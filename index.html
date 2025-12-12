@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link type="image/x-icon" href="img/pcclub.jpg" rel="shortcut icon">
+        <title>Пк клубы СПб</title>
+
+        <link rel="stylesheet" href="style.css">
+        <script type="text/javascript" src="app.js" defer=""></script>
+    </head>
+
+
+    <header>
+
+    <div class="logo">
+        <img src="img/logo.png  " height="100px">
+    </div>
+
+    <h1 class="site-title">
+    Компьютерные клубы в СПб  
+    </h1>
+
+    <nav>
+        <ul>
+            <li><a href="#section1">О клубе</a></li>
+            <li><a href="#section2">Клубы</a></li>
+            <li><a href="#section3">Бронирование</a></li>
+        </ul>
+    </nav>
+
+  </header>
+  <div class="slider-container">
+        <div class="slider">
+          <img src="img/1.jpg"  height="200px" onclick="openFullscreenImage(this)">
+          <img src="img/2.jpg"  height="200px" onclick="openFullscreenImage(this)">
+          <img src="img/3.jpg"  height="200px" onclick="openFullscreenImage(this)">
+        </div>
+        <button class="prev-button" aria-label="Посмотреть предыдущий слайд">&lt;</button>
+        <button class="next-button" aria-label="Посмотреть следующий слайд">&gt</button>  
+    </div>
+
+    <section id="section1">
+
+        <div class="text_o_nas">
+            <h1>О клубе:</h1>
+            <p>Здесь стирается грань. За тяжелой дверью VIP-комнаты вас ждет тишина и фокус. Мониторы становятся порталами. Процессоры и видеокарты последнего поколения — проводниками в иные вселенные.
+            </p>
+            <p>В одном крыле — гул мощных систем охлаждения и четкий стук механики, арена для виртуозов киберспорта. В другом — мягкий свет, огромные диваны и мир консольных саг на гигантских экранах.
+             </p>
+            <p>Мы построили не просто клуб. Мы построили хаб, где пересекаются миры игроков на ПК и приставках. Где можно уединиться в своей башне из слоновой кости или сойтись в битве на общем поле.
+            </p>
+            <p>
+            Приходите. Создайте свою конфигурацию идеального игрового вечера.
+            </p>
+        </div>
+    </section>
+
+    <section id="section2">
+      
+      <div class="column-container">
+
+        <div class="column">
+            <h2>Клуб на Невском</h2>
+            <img src="img/nevski.jpg " class="pic" onclick="openFullscreenImage(this)">
+            <p>В этом клубе вы можете насладиться не только отличными пк, но и отдельными вип комнатами с огромными плазмами, приставками. <p>
+          
+          </div>
+
+
+        <div class="column">
+            <h2>Клуб на Рубинштейна</h2>
+            <img src="img/rubinsh.jpg" class="pic" onclick="openFullscreenImage(this)">
+            <p>Уникальный клуб с баром прямо рядом с вашими пк! Вы можете играть в доту сразу под пивом, не выходя из клуба.</p><p>
+            
+          </div>
+          <div class="column">
+              <h2>Клуб на Софийской</h2>
+              <img src="img/bouling.jpg" class="pic" onclick="openFullscreenImage(this)">
+              <p>Компьютерный клуб, в котором после изнурительной катки в вашей любимой игре, можно с интересом провести время за бильярдом или боулингом.</p>
+              
+            </div>
+      </div>
+
+      <div class="column-container">
+
+          
+
+              <div class="column">
+                  <h2>VR зал на Московском проспекте</h2>
+                  <img src="img/vr.jpg" class="pic" onclick="openFullscreenImage(this)">
+                  <p>Этот клуб оснащен новейшими технологиями VR. В отдельных VIP комнатах вы можете полностью погрузится в атмосферу вашей любимой игры и пережить уникальные впечатления и эмоции. </p>
+                  
+              </div>
+
+          <div class="column">
+              <h2>Клуб на Дыбенко</h2>
+              <img src="img/butkemp.jpg" class="pic" onclick="openFullscreenImage(this)">
+              <p>Клуб, оснащенный несколькими буткемпами для совместной игры или проведения турниров. </p>
+              
+            </div>
+
+      </div>
+
+    <div id="fullscreen-container" class="hidden">
+      <span class="close-button" onclick="closeFullscreenImage()">&times;</span>
+      <img src="" alt="Полноэкранное изображение" id="fullscreen-image">
+    </div>
+
+    </section>
+
+    <section id="section3">
+
+    <form class="obratnuj-zvonok" autocomplete="off" method='post'>
+        <div class="form-zvonok"> 
+          
+          <div>
+            <label>Имя <span>*</span></label>
+            <input  type='text' name='name' required></div>
+          <div>
+            <label>Номер телефона (в формате +7 XXX XXX XX XX) <span>*</span></label>
+            <input pattern="([+][7][\s][0-9][0-9][0-9][\s][0-9][0-9][0-9][\s][0-9][0-9][\s][0-9][0-9])" type='text' name='phone' required></div>
+          <div>
+            <label>Сообщение</label>
+            <input type='text' name='message'>
+          </div>
+
+          <div>
+            <label>Введите текст с картинки<span>*</span></label>
+            <input pattern="smwm" type='text' name='capcha' required>
+          </div>
+          <img src="img/capcha.jpg" class="pic">
+          <input class="bot-send-mail" type='submit' value='Забронировать место'>
+        </div>
+    </form>
+
+    </section>
+
+    <button id="scrollToTopButton">Вверх</button>
+
+
+</body>
+
+<footer style="width: 100%;">
+
+  <div class="social-icons">
+    <a href="https://www.tiktok.com/@colizeumul_ulyanovsk" class="social-icon"><img src="img/TT.png" alt="ТT"></a>
+    <a href="https://t.me/fullfocusclubru" class="social-icon"><img src="img/tg.png" alt="TГ"></a>
+    <a href="https://vk.com/fullfocusclub?ysclid=mj2mh5zqbc827885437" class="social-icon"><img src="img/vk.png" alt="ВК"></a>
+  </div>
+  
+</footer>
+</html>
